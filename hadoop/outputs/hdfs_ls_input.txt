@@ -1,0 +1,2 @@
+Found 1 items
+-rw-r--r--   1 m25de1028 supergroup         25 2026-02-14 21:46 /user/m25de1028/input/sample.txt
